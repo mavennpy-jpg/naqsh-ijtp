@@ -3,425 +3,216 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NAQSH 2027 · Students' Empowerment Expo · Karachi</title>
-<meta name="description" content="NAQSH 2027 Students' Empowerment Expo by Islami Jamiat Talibat Pakistan, Karachi. Sunday 10 January 2027, 11 AM – 4 PM, Imperial Banquet, Main Dalmia Road. Register, compete, book a stall, and explore Karachi university fees and admissions.">
-<meta property="og:title" content="NAQSH 2027 · Students' Empowerment Expo">
-<meta property="og:description" content="Sunday 10 January 2027 · 11 AM – 4 PM · Imperial Banquet, Main Dalmia Road, Karachi">
-<meta property="og:image" content="assets/poster.jpg">
-<meta name="theme-color" content="#0b0626">
+<title>NAQSH 2027 · Education & Career Hub · Karachi Universities Guide</title>
+<meta name="description" content="Departments, fee structures and admission criteria for 26 major universities in Karachi. By NAQSH 2027 Students' Empowerment Expo, Islami Jamiat Talibat Pakistan, Karachi.">
+<meta property="og:title" content="NAQSH 2027 · Karachi Universities Guide">
+<meta property="og:description" content="Departments, fees and admission criteria for 26 major universities in Karachi.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#120c46">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0524; --bg2:#130a3d; --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.12);
-  --text:#f4efff; --muted:#b9add9; --pink:#ff2fb3; --magenta:#d61cff; --violet:#7b3cff;
-  --cyan:#29c4ff; --logo:#0aa0d8; --orange:#ff7a3d; --green:#33d69f; --amber:#ffc247;
-  --grad:linear-gradient(90deg,#ff2fb3,#b42bff 55%,#7b3cff);
-  --radius:18px;
+  --ink:#1c1633; --ink2:#3d3657; --muted:#6b6485; --line:#e6e2f0; --soft:#f6f4fb; --white:#fff;
+  --violet:#7a2cf0; --pink:#d4239c; --grad:linear-gradient(90deg,#e0249a,#8b2cf5);
+  --navy:#120c46; --green:#0f9f6e; --red:#c9324f; --amber:#a86a00;
+  --radius:16px; --shadow:0 1px 2px rgba(28,22,51,.05),0 6px 20px rgba(28,22,51,.06);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.01em}
 a{color:inherit}
-img{max-width:100%;display:block}
-.urdu{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;text-align:left}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 
-/* starfield */
-.sky{position:fixed;inset:0;z-index:-1;pointer-events:none;
+/* ---------- HERO (dark, matches the NAQSH artwork) ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;
   background:
-   radial-gradient(1200px 700px at 85% -10%,rgba(214,28,255,.28),transparent 60%),
-   radial-gradient(900px 600px at -10% 30%,rgba(41,196,255,.16),transparent 60%),
-   radial-gradient(1000px 800px at 50% 120%,rgba(255,47,179,.18),transparent 60%),
-   linear-gradient(180deg,#0a0524,#120838 50%,#0a0524)}
-.sky::before,.sky::after{content:"";position:absolute;inset:0;background-repeat:repeat;opacity:.7}
-.sky::before{background-image:
-  radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),
-  radial-gradient(1px 1px at 120px 80px,#ffd6f5,transparent),
-  radial-gradient(1.2px 1.2px at 200px 160px,#fff,transparent),
-  radial-gradient(1px 1px at 300px 40px,#cfe9ff,transparent),
-  radial-gradient(1.6px 1.6px at 360px 220px,#ff9fe3,transparent);
-  background-size:400px 260px;animation:twinkle 6s ease-in-out infinite alternate}
-.sky::after{background-image:
-  radial-gradient(1px 1px at 60px 120px,#fff,transparent),
-  radial-gradient(1.4px 1.4px at 250px 20px,#b9e8ff,transparent),
-  radial-gradient(1px 1px at 170px 200px,#fff,transparent);
-  background-size:300px 240px;animation:twinkle 9s ease-in-out infinite alternate-reverse}
-@keyframes twinkle{from{opacity:.35}to{opacity:.85}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-.wrap{width:min(1180px,92vw);margin:0 auto}
-section{padding:90px 0}
-.eyebrow{font-family:Orbitron,sans-serif;letter-spacing:.28em;font-size:.75rem;color:var(--cyan);text-transform:uppercase;margin:0 0 10px}
-h2{font-family:Orbitron,sans-serif;font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.15;margin:0 0 14px}
-.lead{color:var(--muted);max-width:720px;margin:0}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-
-/* nav */
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,5,36,.72);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.15),0 0 18px rgba(10,160,216,.5)}
-.brand b{font-family:Orbitron,sans-serif;letter-spacing:.12em;font-size:1.05rem}
-.brand small{display:block;font-size:.68rem;color:var(--muted);letter-spacing:.06em;line-height:1.2}
-.links{display:flex;gap:26px;align-items:center}
-.links a{text-decoration:none;font-size:.92rem;color:var(--muted);transition:color .2s}
-.links a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 30px rgba(214,28,255,.35)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 38px rgba(255,47,179,.5)}
-.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.04)}
-.btn-ghost:hover{background:rgba(255,255,255,.1)}
-.links .btn{color:#fff;padding:9px 18px}
-.menu-btn{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;padding:8px 12px;font-size:1.1rem}
-@media (max-width:860px){
-  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,5,36,.97);border-bottom:1px solid var(--line);padding:8px 0 16px}
-  .links a{padding:12px 6vw;width:100%}
-  .links .btn{width:auto;margin:8px 6vw 0;padding:12px 18px}
-  .links.open{display:flex}
-  .menu-btn{display:block}
+    radial-gradient(700px 500px at 80% 50%,rgba(139,44,245,.35),transparent 70%),
+    radial-gradient(600px 400px at 0% 100%,rgba(224,36,154,.22),transparent 70%),
+    linear-gradient(160deg,#0c0838 0%,#16104f 55%,#1d0f52 100%)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.org{display:flex;align-items:center;gap:12px;text-decoration:none}
+.org img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.18)}
+.org span{font-size:.82rem;line-height:1.35;color:rgba(255,255,255,.82)}
+.org b{display:block;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:.95rem;font-weight:700}
+.top-link{font-size:.88rem;color:rgba(255,255,255,.85);text-decoration:none;border:1px solid rgba(255,255,255,.25);padding:8px 16px;border-radius:999px}
+.top-link:hover{background:rgba(255,255,255,.1)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:16px 0 56px}
+.kicker{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#f3b6ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.1;margin:0 0 16px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#ff5cc6,#b98bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.08rem;color:rgba(255,255,255,.8);max-width:520px;margin:0 0 26px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 28px}
+.stats div b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:1.7rem;font-weight:800;line-height:1.1}
+.stats div span{font-size:.8rem;color:rgba(255,255,255,.65)}
+.cta{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;background:#fff;color:var(--navy);font-weight:600;text-decoration:none;font-size:.98rem;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.art img{width:100%;max-width:430px;margin-left:auto;border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.1),0 0 70px rgba(168,60,245,.25)}
+.event-line{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;font-size:.88rem;color:rgba(255,255,255,.75);display:flex;flex-wrap:wrap;gap:6px 22px}
+.event-line b{color:#fff;font-weight:600}
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr;padding-bottom:40px;gap:8px}
+  .art{order:-1}.art img{max-width:320px;margin:0 auto 18px}
+  .topbar .top-link{display:none}
+  .stats{display:grid;grid-template-columns:repeat(3,auto);gap:16px;justify-content:start}
+  .stats div b{font-size:1.4rem}.stats div span{font-size:.72rem}
 }
 
-/* hero */
-.hero{padding:64px 0 40px}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
-.presents{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.presents img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 24px rgba(10,160,216,.6)}
-.presents p{margin:0;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.6}
-.presents p b{color:#fff;font-weight:500}
-.naqsh-ur{font-size:clamp(3rem,6vw,4.6rem);line-height:1.5;margin:-10px 0 0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(214,28,255,.45))}
-.title{font-family:Orbitron,sans-serif;font-weight:900;font-size:clamp(3rem,8vw,6.2rem);letter-spacing:.08em;line-height:1;margin:0;text-shadow:0 0 30px rgba(255,255,255,.18)}
-.year{display:inline-block;font-family:Orbitron,sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.2em;padding:4px 12px;border-radius:6px;background:linear-gradient(90deg,#ff2f6e,#ff2fb3);vertical-align:middle;margin-left:10px;transform:translateY(-14px)}
-.pill{display:inline-block;margin:22px 0 16px;padding:9px 22px;border-radius:999px;border:1.5px solid rgba(255,47,179,.7);background:rgba(214,28,255,.16);font-family:Orbitron,sans-serif;font-weight:700;letter-spacing:.16em;font-size:clamp(.72rem,1.6vw,.95rem);box-shadow:0 0 24px rgba(214,28,255,.3) inset}
-.verse{font-size:clamp(1.05rem,2.2vw,1.35rem);color:#fff;margin:4px 0 6px;line-height:2.3}
-.verse-en{color:var(--muted);font-size:.88rem;font-style:italic;margin:0 0 28px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.poster{position:relative;max-width:440px;justify-self:end;margin-top:10px}
-.poster img{border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1),0 0 60px rgba(214,28,255,.3);transform:rotate(1.5deg);transition:transform .4s}
-.poster img:hover{transform:rotate(0) scale(1.01)}
-.poster::before{content:"";position:absolute;inset:-30px;background:radial-gradient(closest-side,rgba(214,28,255,.4),transparent);z-index:-1;filter:blur(20px)}
-@media (max-width:960px){.hero-grid{grid-template-columns:1fr}.poster{max-width:420px;margin:0 auto;justify-self:center}}
-
-/* countdown */
-.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,92px));gap:10px;margin:0 0 30px}
-.cd{text-align:center;padding:12px 10px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
-.cd b{display:block;font-family:Orbitron,sans-serif;font-size:1.7rem;line-height:1.1}
-.cd span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-
-/* details strip */
-.details{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:60px}
-.detail{padding:22px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(214,28,255,.16),rgba(123,60,255,.06));border:1px solid rgba(255,47,179,.28)}
-.detail .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);margin-bottom:12px}
-.detail h3{margin:0 0 4px;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.detail p{margin:0;font-weight:600;font-size:1.05rem;line-height:1.35}
-.detail small{display:block;color:var(--muted);font-weight:400;font-size:.85rem;margin-top:4px}
-.detail a{color:var(--cyan);font-size:.85rem;font-weight:500}
-@media (max-width:900px){.details{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.details{grid-template-columns:1fr}}
-
-/* pillars */
-.pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:42px}
-.pillar{padding:28px 20px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);text-align:center;transition:transform .25s,border-color .25s}
-.pillar:hover{transform:translateY(-6px);border-color:var(--c)}
-.orb{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--c);box-shadow:0 0 22px var(--c),inset 0 0 18px rgba(255,255,255,.08);background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.16),rgba(0,0,0,.2))}
-.orb svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.pillar h3{font-family:Orbitron,sans-serif;letter-spacing:.14em;font-size:.95rem;margin:0 0 8px}
-.pillar p{color:var(--muted);font-size:.88rem;margin:0}
-@media (max-width:1000px){.pillars{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:620px){.pillars{grid-template-columns:1fr 1fr}}
-
-/* register */
-.reg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:42px}
-.reg{position:relative;padding:30px 26px;border-radius:22px;background:linear-gradient(170deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
-.reg::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--g)}
-.reg .num{font-family:Orbitron,sans-serif;font-size:.8rem;color:var(--muted);letter-spacing:.2em}
-.reg h3{font-family:Orbitron,sans-serif;font-size:1.15rem;margin:8px 0 10px;letter-spacing:.04em}
-.reg p{color:var(--muted);font-size:.93rem;margin:0 0 22px;flex:1}
-.reg .price{color:#fff;font-weight:600}
-.reg .btn{align-self:flex-start}
-@media (max-width:900px){.reg-grid{grid-template-columns:1fr}}
-
-/* hub */
-.hub-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.note{margin-top:22px;padding:14px 18px;border-radius:14px;background:rgba(255,194,71,.08);border:1px solid rgba(255,194,71,.3);color:#ffe2a6;font-size:.88rem}
-.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:30px 0 22px}
-.search{flex:1 1 280px;position:relative}
-.search input{width:100%;padding:14px 18px 14px 46px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:.95rem;outline:none;transition:border-color .2s,box-shadow .2s}
-.search input:focus{border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,47,179,.18)}
-.search input::placeholder{color:#9d90c4}
-.search svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:#9d90c4;fill:none;stroke-width:2}
+/* ---------- GUIDE (light) ---------- */
+main{padding:56px 0 80px}
+.section-head h2{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 4px;font-weight:800}
+.section-head p{margin:0 0 18px;color:var(--muted)}
+.note{display:flex;gap:10px;padding:12px 16px;border-radius:12px;background:#fff8e8;border:1px solid #f3dfae;color:#6d4c00;font-size:.88rem;margin:0 0 18px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(246,244,251,.94);backdrop-filter:blur(10px);padding:12px 0;margin-bottom:4px}
+.search{position:relative;display:block;margin-bottom:12px}
+.search input{width:100%;padding:15px 18px 15px 48px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:1rem;outline:none;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(122,44,240,.12)}
+.search svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:19px;height:19px;stroke:#8a83a3;fill:none;stroke-width:2}
 .tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tab{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:.85rem;cursor:pointer;transition:all .2s}
-.tab:hover{color:#fff;border-color:rgba(255,255,255,.3)}
-.tab[aria-pressed="true"]{background:var(--grad);color:#fff;border-color:transparent}
-.count{color:var(--muted);font-size:.85rem;margin:0 0 14px}
+.tab{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);font:inherit;font-size:.88rem;font-weight:500;cursor:pointer;transition:all .15s}
+.tab:hover{border-color:#cbc3e0}
+.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.count{color:var(--muted);font-size:.88rem;margin:6px 0 14px}
+
 .unis{display:grid;gap:12px}
-.uni{border-radius:16px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:border-color .2s}
-.uni[open]{border-color:rgba(255,47,179,.45);background:rgba(255,255,255,.06)}
+.uni{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:border-color .2s}
+.uni[open]{border-color:#cdbdf3}
 .uni summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:16px 20px}
 .uni summary::-webkit-details-marker{display:none}
-.badge{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-family:Orbitron,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.04em;text-align:center;line-height:1.1;padding:4px;background:var(--bgc);color:#fff}
-.uni h3{margin:0;font-size:1.02rem;font-weight:600;line-height:1.35}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:5px;font-size:.78rem;color:var(--muted);align-items:center}
-.chip{padding:2px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
-.st-open{color:#0b2a1f;background:var(--green);border-color:transparent;font-weight:600}
-.st-closed{color:#ffd0d8;background:rgba(255,80,110,.15);border-color:rgba(255,80,110,.4)}
-.st-tbc{color:#ffe2a6;background:rgba(255,194,71,.1);border-color:rgba(255,194,71,.35)}
-.chev{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:transform .25s}
+.uni summary:hover h3{color:var(--violet)}
+.badge{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:.72rem;text-align:center;line-height:1.1;padding:4px;color:#fff;background:var(--bgc)}
+.uni h3{margin:0;font-size:1.05rem;font-weight:700;line-height:1.35;transition:color .15s}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;font-size:.8rem;color:var(--muted);align-items:center}
+.chip{padding:2px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap;color:var(--ink2)}
+.st-open{background:#e5f7ef;border-color:#b5e6cf;color:var(--green);font-weight:600}
+.st-closed{background:#fdecef;border-color:#f5c3cd;color:var(--red);font-weight:600}
+.st-tbc{background:#fff6e0;border-color:#f1dca3;color:var(--amber);font-weight:600}
+.chev{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--soft);transition:transform .25s}
 .uni[open] .chev{transform:rotate(180deg)}
-.chev svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2}
-.uni-body{padding:4px 20px 24px;border-top:1px solid var(--line)}
-.uni-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin:16px 0 6px}
-.src{font-size:.8rem;color:var(--muted);font-style:italic}
-.site-link{font-size:.85rem;color:var(--cyan);text-decoration:none;font-weight:500}
+.chev svg{width:16px;height:16px;stroke:var(--ink2);fill:none;stroke-width:2.2}
+.uni-body{padding:2px 20px 24px;border-top:1px solid var(--line)}
+.uni-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;margin:14px 0 4px}
+.src{font-size:.8rem;color:var(--muted)}
+.site-link{font-size:.88rem;color:var(--violet);text-decoration:none;font-weight:600}
 .site-link:hover{text-decoration:underline}
-.uni-body h4{font-family:Orbitron,sans-serif;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);margin:22px 0 10px}
-.groups{columns:2 360px;column-gap:28px}
+.uni-body h4{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pink);margin:22px 0 10px;font-weight:700}
+.groups{columns:2 340px;column-gap:32px}
 .group{break-inside:avoid;margin-bottom:16px}
-.group h5{margin:0 0 6px;font-size:.88rem;font-weight:600;color:#fff}
+.group h5{margin:0 0 4px;font-size:.92rem;font-weight:700;color:var(--ink)}
 .group ul,.reqs{list-style:none;margin:0;padding:0}
-.group li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.09);font-size:.86rem}
-.group li span{color:#e7defc}
-.group li em{font-style:normal;color:#fff;font-weight:500;white-space:nowrap;text-align:right}
-.group li em.na{color:#8f84b5;font-weight:400}
-.group li.hit{background:rgba(255,47,179,.12);border-radius:6px;padding-left:6px;padding-right:6px}
-.reqs li{position:relative;padding:5px 0 5px 22px;font-size:.88rem;color:#e7defc}
+.group li{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid #f0edf6;font-size:.9rem}
+.group li span{color:var(--ink2)}
+.group li em{font-style:normal;color:var(--ink);font-weight:600;white-space:nowrap;text-align:right}
+.group li em.na{color:#a49dba;font-weight:400}
+.group li.hit{background:#f3ecff;border-radius:6px;padding-left:8px;padding-right:8px}
+.reqs li{position:relative;padding:5px 0 5px 22px;font-size:.92rem;color:var(--ink2)}
 .reqs li::before{content:"";position:absolute;left:4px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--grad)}
-.fee-notes{font-size:.82rem;color:var(--muted);margin:4px 0 0;padding-left:18px}
-.dates{padding:14px 16px;border-radius:12px;background:rgba(41,196,255,.07);border:1px solid rgba(41,196,255,.25);font-size:.88rem}
-.dates p{margin:2px 0}
-.empty{padding:40px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
-@media (max-width:420px){.cd b{font-size:1.35rem}.cd span{letter-spacing:.06em}}
-@media (max-width:600px){.uni summary{grid-template-columns:auto 1fr;padding:14px}.chev{display:none}.badge{width:44px;height:44px;font-size:.62rem}.group li{flex-direction:column;gap:0}.group li em{text-align:left}}
+.fee-notes{font-size:.85rem;color:var(--muted);margin:4px 0 0;padding-left:18px}
+.dates{padding:14px 16px;border-radius:12px;background:#f3f0ff;border:1px solid #e1d8fb;font-size:.9rem;color:var(--ink2)}
+.dates p{margin:3px 0}
+.empty{padding:40px;text-align:center;color:var(--muted);border:1px dashed #d6d0e6;border-radius:16px;background:#fff}
+@media (max-width:600px){
+  .uni summary{grid-template-columns:auto 1fr;padding:14px}.chev{display:none}
+  .badge{width:46px;height:46px;font-size:.62rem}
+  .group li{flex-direction:column;gap:0}.group li em{text-align:left}
+}
 
-/* footer */
-footer{padding:60px 0 40px;border-top:1px solid var(--line);background:rgba(0,0,0,.25)}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;align-items:flex-start}
-.foot .brand img{width:52px;height:52px}
-.socials{display:flex;flex-direction:column;gap:10px;font-size:.92rem}
-.socials a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--muted)}
-.socials a:hover{color:#fff}
-.socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
-.copy{margin-top:34px;color:#8f84b5;font-size:.8rem;text-align:center}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.reveal.in{opacity:1;transform:none}
+footer{background:#fff;border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
+.foot .brand{display:flex;align-items:center;gap:12px}
+.foot .brand img{width:40px;height:40px;border-radius:50%}
+.foot .brand b{display:block;color:var(--ink);font-family:"Plus Jakarta Sans",sans-serif}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.foot nav a{text-decoration:none;color:var(--ink2);font-weight:500}
+.foot nav a:hover{color:var(--violet)}
 </style>
 </head>
 <body>
-<div class="sky" aria-hidden="true"></div>
 
-<header>
-  <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="#top">
-      <img src="assets/logo.png" alt="Islami Jamiat Talibat logo">
-      <span><b>NAQSH</b><small>Students' Empowerment Expo 2027</small></span>
-    </a>
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn">☰</button>
-    <div class="links" id="links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#hub">University Guide</a>
-      <a href="#register" class="btn btn-primary">Register</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="org" href="#">
+        <img src="assets/logo.png" alt="Islami Jamiat Talibat logo">
+        <span><b>Islami Jamiat Talibat Pakistan</b>Karachi · Education &amp; Career Hub</span>
+      </a>
+      <a class="top-link" href="#guide">Browse universities ↓</a>
     </div>
-  </nav>
+
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">NAQSH 2027 · Education &amp; Career Hub</span>
+        <h1>Find the right <em>university</em> in Karachi</h1>
+        <p class="lead">Departments, fee structures and admission criteria for Karachi's major universities, all in one place.</p>
+        <div class="stats">
+          <div><b id="statUnis">26</b><span>Universities</span></div>
+          <div><b id="statProgs">–</b><span>Programmes &amp; departments</span></div>
+          <div><b>4</b><span>Fields of study</span></div>
+        </div>
+        <a class="cta" href="#guide">Check universities →</a>
+      </div>
+      <div class="art">
+        <img src="assets/naqsh-hero.webp" alt="NAQSH 2027 Students' Empowerment Expo" width="1080" height="1080">
+      </div>
+    </div>
+  </div>
+  <div class="wrap event-line">
+    <span><b>NAQSH Students' Empowerment Expo</b></span>
+    <span>Sunday, 10 January 2027 · 11 AM – 4 PM</span>
+    <span>Imperial Banquet, Main Dalmia Road, Karachi</span>
+  </div>
 </header>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="presents">
-          <img src="assets/logo.png" alt="">
-          <p><b>Islami Jamiat Talibat Pakistan, Karachi</b><br>presents</p>
-        </div>
-        <p class="urdu naqsh-ur" lang="ur" aria-hidden="true">نقش</p>
-        <h1 class="title">NAQSH<span class="year">2027</span></h1>
-        <div class="pill">STUDENTS' EMPOWERMENT EXPO</div>
-        <p class="urdu verse" lang="ur">نقش ہیں سب ناتمام خونِ جگر کے بغیر</p>
-        <p class="verse-en">"Every masterpiece stays unfinished without the heart's blood." — Allama Iqbal</p>
-        <div class="countdown" id="countdown" aria-live="polite">
-          <div class="cd"><b id="d">--</b><span>Days</span></div>
-          <div class="cd"><b id="h">--</b><span>Hours</span></div>
-          <div class="cd"><b id="m">--</b><span>Minutes</span></div>
-          <div class="cd"><b id="s">--</b><span>Seconds</span></div>
-        </div>
-        <div class="cta">
-          <a class="btn btn-primary" href="#register">Register now →</a>
-          <a class="btn btn-ghost" href="#hub">Explore universities</a>
-        </div>
-      </div>
-      <div class="poster">
-        <img src="assets/poster.jpg" alt="NAQSH 2027 official poster: Sunday 10 January 2027, 11:00 AM to 4:00 PM, Imperial Banquet, Main Dalmia Road, Karachi. Registration fee Rs 500, early bird Rs 300." width="840" height="1130">
-      </div>
+<main id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Karachi universities guide</h2>
+      <p>Tap a university to see its programmes, fees and entry requirements.</p>
     </div>
+    <div class="note"><span aria-hidden="true">ℹ️</span><span>Fees and dates are from the 2026 admission cycle, and some come from unofficial sources (each card says where its data comes from). Always confirm on the university's official website before applying.</span></div>
 
-    <div class="wrap details" id="about">
-      <div class="detail reveal">
-        <div class="ic">📅</div>
-        <h3>Date</h3>
-        <p>Sunday, 10 January 2027</p>
-      </div>
-      <div class="detail reveal">
-        <div class="ic">⏰</div>
-        <h3>Time</h3>
-        <p>11:00 AM – 4:00 PM</p>
-      </div>
-      <div class="detail reveal">
-        <div class="ic">📍</div>
-        <h3>Venue</h3>
-        <p>Imperial Banquet</p>
-        <small>Main Dalmia Road, Karachi</small>
-        <a href="https://www.google.com/maps/search/?api=1&query=Imperial+Banquet+Main+Dalmia+Road+Karachi" target="_blank" rel="noopener">Open in Maps ↗</a>
-      </div>
-      <div class="detail reveal">
-        <div class="ic">🎟️</div>
-        <h3>Registration</h3>
-        <p>Rs. 500</p>
-        <small>Early bird discount: <b style="color:#fff">Rs. 300</b></small>
-      </div>
+    <div class="toolbar">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search a university or programme: Computer Science, MBBS, BBA…" aria-label="Search universities and programmes">
+      </label>
+      <div class="tabs" id="tabs" role="group" aria-label="Filter by field"></div>
     </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="wrap">
-      <p class="eyebrow">The Experience</p>
-      <h2>Leave your <span class="grad-text">mark</span></h2>
-      <p class="lead">NAQSH (نقش) means <em>imprint</em>. A one-day expo for students in Karachi: competitions, a student entrepreneur showcase, and guidance on university admissions.</p>
-      <div class="pillars">
-        <div class="pillar reveal" style="--c:#29c4ff">
-          <div class="orb"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M1.5 18c0-2 1.5-3.5 3.5-3.5M22.5 18c0-2-1.5-3.5-3.5-3.5"/></svg></div>
-          <h3>CONNECT</h3><p>Meet driven students from across Karachi.</p>
-        </div>
-        <div class="pillar reveal" style="--c:#b42bff">
-          <div class="orb"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="11" rx="1"/><path d="M12 15v3M8 21l4-3 4 3M7 12V9M11 12V7M15 12v-2"/></svg></div>
-          <h3>PITCH</h3><p>Put your ideas forward in the expo's competitions.</p>
-        </div>
-        <div class="pillar reveal" style="--c:#8f5bff">
-          <div class="orb"><svg viewBox="0 0 24 24"><path d="M12 2l5 2.8v5.6L12 13 7 10.4V4.8zM7 10.4l-5 2.8v5.6L7 21.6l5-2.8M17 10.4l5 2.8v5.6l-5 2.8-5-2.8v-5.6"/></svg></div>
-          <h3>BUILD</h3><p>Plan your next step with the university admissions guide.</p>
-        </div>
-        <div class="pillar reveal" style="--c:#ff7a3d">
-          <div class="orb"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15.5 15H18a3 3 0 003-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></div>
-          <h3>CREATE</h3><p>Student entrepreneurs can book a stall and show their work.</p>
-        </div>
-        <div class="pillar reveal" style="--c:#ff2fb3">
-          <div class="orb"><svg viewBox="0 0 24 24"><path d="M4 20V14M9.5 20v-8M15 20v-5M20.5 20V9M4 10l6-5 4 3 6.5-5M16 3h4.5v4.5"/></svg></div>
-          <h3>THRIVE</h3><p>Leave with a clearer path for your studies and career.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- REGISTER -->
-  <section id="register">
-    <div class="wrap">
-      <p class="eyebrow">Be part of it</p>
-      <h2>Register for <span class="grad-text">NAQSH 2027</span></h2>
-      <p class="lead">Pick the form that fits you. Each opens the official Google Form in a new tab.</p>
-      <div class="reg-grid">
-        <div class="reg reveal" style="--g:linear-gradient(90deg,#29c4ff,#7b3cff)">
-          <span class="num">01</span>
-          <h3>Event Registration</h3>
-          <p>Secure your seat at the expo. <span class="price">Rs. 500</span>, with an early bird discount price of <span class="price">Rs. 300</span>.</p>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSdFwA55Ia3pHWpR8ve3OPIhzLYGsNioOTGvd7c18zTBpKw_og/viewform">Register to attend ↗</a>
-        </div>
-        <div class="reg reveal" style="--g:linear-gradient(90deg,#b42bff,#ff2fb3)">
-          <span class="num">02</span>
-          <h3>Competition Registration</h3>
-          <p>Want to compete? Sign up for the NAQSH competitions and pitch your talent.</p>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/1Okfx0mHMft_fYiCX5oTyld60DzXMi9pxxyeOITWYeLA/viewform">Enter a competition ↗</a>
-        </div>
-        <div class="reg reveal" style="--g:linear-gradient(90deg,#ff7a3d,#ff2fb3)">
-          <span class="num">03</span>
-          <h3>Entrepreneur Showcase</h3>
-          <p>Running a small business or side project? Book a stall at the Entrepreneur Showcase.</p>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSfmS_JGc3C1NfdgwGi5v5wN0nha7zv5nrOi9Nu5tRuou0cHaw/viewform">Book a stall ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HUB -->
-  <section id="hub">
-    <div class="wrap">
-      <div class="hub-head">
-        <div>
-          <p class="eyebrow">Education &amp; Career Hub</p>
-          <h2>Karachi universities: <span class="grad-text">fees &amp; admissions</span></h2>
-          <p class="lead">Departments, fee structures and entry criteria for <b id="uniTotal">26</b> major universities in Karachi, all in one place. Tap a university to see the details.</p>
-        </div>
-      </div>
-      <div class="note">⚠️ Fees and dates are for the 2026 cycle and some come from unofficial sources (each university's card says where its data comes from). Always confirm on the university's official website before applying.</div>
-
-      <div class="tools">
-        <label class="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input id="q" type="search" placeholder="Search a university or programme, e.g. Computer Science, MBBS, BBA" aria-label="Search universities and programmes">
-        </label>
-        <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
-      </div>
-      <p class="count" id="count"></p>
-      <div class="unis" id="unis"></div>
-    </div>
-  </section>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="unis" id="unis"></div>
+  </div>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="brand" href="#top">
-          <img src="assets/logo.png" alt="">
-          <span><b>NAQSH 2027</b><small>Islami Jamiat Talibat Pakistan, Karachi</small></span>
-        </a>
-        <p style="color:var(--muted);font-size:.9rem;max-width:380px;margin:16px 0 0">Students' Empowerment Expo · Sunday 10 January 2027 · Imperial Banquet, Main Dalmia Road, Karachi.</p>
-      </div>
-      <div class="socials">
-        <a href="https://www.instagram.com/naqsh.students.expo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>@naqsh.students.expo</a>
-        <a href="https://www.instagram.com/islamijamiattalibat.karachi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>@islamijamiattalibat.karachi</a>
-        <span style="display:inline-flex;align-items:center;gap:10px;color:var(--muted)"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"/></svg>Facebook: jamiattalibatkarachi.org</span>
-      </div>
+  <div class="wrap foot">
+    <div class="brand">
+      <img src="assets/logo.png" alt="">
+      <span><b>NAQSH 2027</b>Islami Jamiat Talibat Pakistan, Karachi</span>
     </div>
-    <p class="copy">© 2027 NAQSH · Islami Jamiat Talibat Pakistan, Karachi</p>
+    <nav aria-label="Social">
+      <a href="https://www.instagram.com/naqsh.students.expo/" target="_blank" rel="noopener">Instagram · @naqsh.students.expo</a>
+      <a href="https://www.instagram.com/islamijamiattalibat.karachi/" target="_blank" rel="noopener">Instagram · @islamijamiattalibat.karachi</a>
+    </nav>
   </div>
 </footer>
 
 <script src="data.js"></script>
 <script>
-// mobile menu
-const menuBtn=document.getElementById('menuBtn'),links=document.getElementById('links');
-menuBtn.addEventListener('click',()=>{const o=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
-links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)}));
-
-// countdown to 10 Jan 2027, 11:00 PKT
-const target=new Date('2027-01-10T11:00:00+05:00').getTime();
-const pad=n=>String(n).padStart(2,'0');
-function tick(){
-  let diff=target-Date.now();
-  if(diff<=0){document.getElementById('countdown').innerHTML='<div class="cd" style="padding:12px 20px"><b style="font-size:1.1rem">NAQSH 2027 has begun. See you there!</b></div>';return}
-  const d=Math.floor(diff/864e5);diff%=864e5;const h=Math.floor(diff/36e5);diff%=36e5;const m=Math.floor(diff/6e4);const s=Math.floor(diff%6e4/1e3);
-  document.getElementById('d').textContent=d;document.getElementById('h').textContent=pad(h);document.getElementById('m').textContent=pad(m);document.getElementById('s').textContent=pad(s);
-  setTimeout(tick,1000);
-}
-tick();
-
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-// university hub
-const CAT_COLORS={business:'linear-gradient(135deg,#29c4ff,#3b5bff)',engineering:'linear-gradient(135deg,#8f5bff,#d61cff)',medical:'linear-gradient(135deg,#ff2fb3,#ff5a7a)',other:'linear-gradient(135deg,#ff7a3d,#ff2fb3)'};
+const CAT_COLORS={business:'linear-gradient(135deg,#2f8cf0,#3f4fe0)',engineering:'linear-gradient(135deg,#7a2cf0,#a64bf5)',medical:'linear-gradient(135deg,#e0249a,#f0567a)',other:'linear-gradient(135deg,#f07a2c,#e0249a)'};
 const STATUS={open:['Admissions open','st-open'],closed:['Admissions closed','st-closed'],tbc:['Dates not confirmed','st-tbc']};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const progCount=u=>u.groups.reduce((n,g)=>n+g[1].length,0);
-document.getElementById('uniTotal').textContent=UNIVERSITIES.length;
+document.getElementById('statUnis').textContent=UNIVERSITIES.length;
+document.getElementById('statProgs').textContent=Math.floor(UNIVERSITIES.reduce((n,u)=>n+progCount(u),0)/50)*50+'+';
 
 let cat='all',query='';
 const tabs=document.getElementById('tabs');
-[['all','All']].concat(Object.entries(CATEGORIES)).forEach(([k,label])=>{
+[['all','All fields']].concat(Object.entries(CATEGORIES)).forEach(([k,label])=>{
   const b=document.createElement('button');b.className='tab';b.textContent=label;b.setAttribute('aria-pressed',k===cat);
   b.onclick=()=>{cat=k;tabs.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t===b));render()};
   tabs.appendChild(b);
@@ -434,10 +225,11 @@ function itemRow(raw,q,na){
 }
 function groupsHTML(groups,q,na){return '<div class="groups">'+groups.map(([t,items])=>`<div class="group"><h5>${esc(t)}</h5><ul>${items.map(i=>itemRow(i,q,na)).join('')}</ul></div>`).join('')+'</div>'}
 
-function card(u,i,q,matchedProg){
+function card(u,q,openIt){
   const st=u.status?STATUS[u.status]:null;
   const host=u.url.replace(/^https?:\/\//,'').replace(/\/$/,'');
-  return `<details class="uni"${matchedProg?' open':''}>
+  const hasFees=u.fees&&u.fees.length;
+  return `<details class="uni"${openIt?' open':''}>
   <summary>
     <div class="badge" style="--bgc:${CAT_COLORS[u.cat]}">${esc(u.short)}</div>
     <div>
@@ -452,11 +244,11 @@ function card(u,i,q,matchedProg){
       <a class="site-link" href="${esc(u.url)}" target="_blank" rel="noopener">${esc(host)} ↗</a>
     </div>
     <h4>Programmes &amp; fees</h4>
-    ${groupsHTML(u.groups,q,(u.fees&&u.fees.length)?'See fee details':'Fee not published')}
-    ${(u.fees&&u.fees.length)||u.feeNotes?`<h4>Fee details &amp; other charges</h4>${u.fees&&u.fees.length?groupsHTML(u.fees,''):''}${u.feeNotes?`<ul class="fee-notes">${u.feeNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}`:''}
+    ${groupsHTML(u.groups,q,hasFees?'See fee details':'Fee not published')}
+    ${hasFees||u.feeNotes?`<h4>Fee details &amp; other charges</h4>${hasFees?groupsHTML(u.fees,''):''}${u.feeNotes?`<ul class="fee-notes">${u.feeNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}`:''}
     <h4>Entry test &amp; admission requirements</h4>
     <ul class="reqs">${u.req.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
-    ${u.dates?`<h4>Admission dates</h4><div class="dates">${st?`<p><span class="chip ${st[1]}">${st[0]}</span></p>`:''}${u.dates.map(d=>`<p>${esc(d)}</p>`).join('')}</div>`:''}
+    ${u.dates?`<h4>Admission dates</h4><div class="dates">${u.dates.map(d=>`<p>${esc(d)}</p>`).join('')}</div>`:''}
   </div>
 </details>`;
 }
@@ -464,15 +256,15 @@ function card(u,i,q,matchedProg){
 function render(){
   const q=query.trim().toLowerCase();
   const out=[];
-  UNIVERSITIES.forEach((u,i)=>{
+  UNIVERSITIES.forEach(u=>{
     if(cat!=='all'&&u.cat!==cat)return;
-    if(!q){out.push(card(u,i,'',false));return}
+    if(!q){out.push(card(u,'',false));return}
     const nameHit=(u.name+' '+u.short).toLowerCase().includes(q);
     const progHit=u.groups.some(g=>g[1].some(it=>it.split('|')[0].toLowerCase().includes(q)));
-    if(nameHit||progHit)out.push(card(u,i,q,progHit&&!nameHit));
+    if(nameHit||progHit)out.push(card(u,q,progHit&&!nameHit));
   });
   document.getElementById('unis').innerHTML=out.length?out.join(''):'<div class="empty">No universities match that search. Try a broader term like "Computer" or "Pharm".</div>';
-  document.getElementById('count').textContent=`Showing ${out.length} of ${UNIVERSITIES.length} universities`+(q?` matching "${query.trim()}"`:'');
+  document.getElementById('count').textContent=`Showing ${out.length} of ${UNIVERSITIES.length} universities`+(q?` with "${query.trim()}"`:'');
 }
 let t;document.getElementById('q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{query=e.target.value;render()},120)});
 render();
