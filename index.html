@@ -73,8 +73,8 @@ main{padding:48px 0 70px}
 .field{position:relative;display:block;padding:0;border:0;cursor:pointer;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:#ddd;text-align:left;
   opacity:0;transform:translateY(14px);box-shadow:var(--shadow);transition:box-shadow .3s}
 .fields.in .field{animation:rise .6s var(--ease) forwards;animation-delay:calc(var(--i) * 40ms)}
-.field img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,center 30%);transition:transform .6s var(--ease)}
-.field::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,8,48,0) 38%,rgba(14,8,48,.88) 100%);transition:background .3s}
+.field img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,center);transition:transform .6s var(--ease)}
+.field::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,8,48,0) 28%,rgba(14,8,48,.62) 66%,rgba(14,8,48,.92) 100%);transition:background .3s}
 .field:hover img{transform:scale(1.05)}
 .field:hover{box-shadow:0 10px 26px rgba(20,16,40,.18)}
 .field:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
@@ -220,7 +220,7 @@ footer nav a:hover{text-decoration:underline}
 <script src="data.js"></script>
 <script src="fields.js"></script>
 <script>
-const PHOTO_POS={med:'center 20%',social:'center 35%',edu:'center 40%',biz:'center 25%',lang:'center 30%'};
+const PHOTO_POS={cs:'70% center'};
 const TYPES={business:'Business school',engineering:'Engineering & technology',medical:'Medical & health sciences',other:'University'};
 const LOGO={'NUST PNEC':'PNEC.png',Baqai:'BAQAI.png',Habib:'HABIB.svg',Indus:'INDUS.png'};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
